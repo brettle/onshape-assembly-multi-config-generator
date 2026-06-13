@@ -1,0 +1,6 @@
+{
+  "name": "Onshape Assembly Multi-Config Generator",
+  "description": "Browser-based CAD automation utility to duplicate Part Studios, configure increment parameter indexes, and replicate mate chains inside Onshape assemblies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
